@@ -18,7 +18,7 @@ section{padding:90px 20px;max-width:1080px;margin:auto}
 
 /* Nav */
 .nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 24px;background:rgba(7,8,22,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.brand{font:700 1.1rem var(--head);text-decoration:none}.brand span{color:var(--ion)}
+.brand{display:inline-flex;align-items:center;gap:10px;font:700 1.1rem var(--head);text-decoration:none}.brand svg{width:38px;height:38px;overflow:visible;transition:transform .6s}.brand:hover svg{transform:rotate(-20deg) scale(1.1)}.brand b{font-weight:700}.brand span{color:var(--ion)}
 .nav nav{display:flex;gap:26px}
 .nav nav a{text-decoration:none;color:var(--mute);font-weight:500;transition:color .2s}
 .nav nav a:hover{color:var(--ion)}
@@ -178,3 +178,5 @@ main,section,.grid>*{min-width:0}
   .orbit-card{padding:20px 8px 6px}
   .chip{font-size:.72rem;padding:4px 9px}
 }
+
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

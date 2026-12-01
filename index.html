@@ -3,10 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Code Galaxy | Stavan Pathare</title>
-<meta name="description" content="Stavan Pathare – full stack web developer building web experiences that are out of this world.">
 <meta name="theme-color" content="#070816">
-<link rel="icon" type="image/png" href="assets/icons/icon.png">
+<title>Galaxy Profile | Stavan Pathare</title>
+<meta name="description" content="Galaxy Profile: explore web projects, skills and certificates of a full stack developer skilled in HTML, CSS, JavaScript, Node.js and MongoDB.">
+<meta name="keywords" content="Stavan Pathare, Galaxy Profile, Stavan Pathare developer, full stack developer portfolio, web developer portfolio, frontend developer, backend developer, Node.js, MongoDB, JavaScript">
+<meta name="author" content="Stavan Pathare">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://galaxyprofile.netlify.app/">
+<meta name="google-site-verification" content="yh-71o62KoYv-DYmOqUSHqqe1skYpYGv1SrpkGSXJMw" />
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Galaxy Profile">
+<meta property="og:title" content="Galaxy Profile | Stavan Pathare">
+<meta property="og:description" content="Web projects, skills and certificates of Stavan Pathare, a full stack developer crafting web experiences that are out of this world.">
+<meta property="og:url" content="https://galaxyprofile.netlify.app/">
+<meta property="og:image" content="https://galaxyprofile.netlify.app/assets/images/og-image.png">
+<meta property="og:image:width" content="1254">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Stavan Pathare Portfolio – space themed developer website">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Galaxy Profile | Stavan Pathare">
+<meta name="twitter:description" content="Web projects, skills and certificates of Stavan Pathare, full stack developer.">
+<meta name="twitter:image" content="https://galaxyprofile.netlify.app/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Galaxy Profile","url":"https://galaxyprofile.netlify.app/","inLanguage":"en"},
+{"@type":"Person","name":"Stavan Pathare","url":"https://galaxyprofile.netlify.app/","jobTitle":"Full Stack Web Developer","description":"Web developer skilled in HTML, CSS, JavaScript, Node.js, Express.js and MongoDB.","image":"https://galaxyprofile.netlify.app/assets/icons/icon.png","knowsAbout":["HTML","CSS","JavaScript","Node.js","Express.js","MongoDB","Web Development"],"sameAs":["https://github.com/stavanpathare","https://www.linkedin.com/in/stavanpathare/","https://www.instagram.com/stavan_pathare","https://t.me/Stavan188","https://stavanlabs.is-a.dev"]}
+]}
+</script>
+<link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg">
+<link rel="alternate icon" type="image/png" href="assets/icons/icon.png">
+<link rel="preload" href="style.css" as="style">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
@@ -16,7 +43,7 @@
 <canvas id="space" aria-hidden="true"></canvas>
 
 <header class="nav" id="nav">
-  <a href="#top" class="brand">Stavan<span>.</span></a>
+  <a href="#top" class="brand" aria-label="Stavan Pathare – home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><radialGradient id="np" cx=".3" cy=".25" r=".95"><stop offset="0" stop-color="#b9a8ff"/><stop offset=".5" stop-color="#6d4dff"/><stop offset="1" stop-color="#1b1260"/></radialGradient><linearGradient id="nr" x1="0" x2="1"><stop offset="0" stop-color="#6be0ff"/><stop offset="1" stop-color="#ff9f6b"/></linearGradient><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#6be0ff"/></linearGradient></defs><g transform="rotate(-20 50 50)"><path d="M4 50A46 14 0 0 1 96 50" fill="none" stroke="#6be0ff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/><circle cx="85" cy="41" r="4.5" fill="#ff9f6b"/></g><circle cx="50" cy="50" r="30" fill="url(#np)"/><ellipse cx="40" cy="38" rx="14" ry="8" fill="#fff" opacity=".14" transform="rotate(-30 40 38)"/><path d="M60 38C60 27 40 27 40 39C40 52 61 46 61 60C61 73 38 72 38 62" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><g transform="rotate(-20 50 50)"><path d="M4 50A46 14 0 0 0 96 50" fill="none" stroke="url(#nr)" stroke-width="3.5" stroke-linecap="round"/></g></svg><b>Stavan<span>.</span></b></a>
   <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i></button>
   <nav id="menu">
     <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
@@ -25,10 +52,10 @@
 
 <main id="top">
   <!-- Hero -->
-  <section class="hero">
+  <section class="hero" aria-label="Stavan Pathare Portfolio introduction">
     <div class="hero-text">
       <p class="roles"><span>Frontend Wizard</span><span>Backend Tamer</span><span>Full Stack Explorer</span></p>
-      <h1>Stavan Pathare</h1>
+      <h1>Stavan Pathare<span class="sr-only"> Portfolio – Full Stack Web Developer</span></h1>
       <p class="tagline">Crafting web experiences that are out of this world.</p>
       <div class="cta">
         <button id="journeyBtn" class="btn">🚀 Begin Journey</button>
