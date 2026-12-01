@@ -1,165 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="icon" type="image/png" href="assets/icons/icon.png">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Code Galaxy | Stavan</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Code Galaxy | Stavan Pathare</title>
+<meta name="description" content="Stavan Pathare – full stack web developer building web experiences that are out of this world.">
+<meta name="theme-color" content="#070816">
+<link rel="icon" type="image/png" href="assets/icons/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- hero -->
-    <div class="hero">
-        <div class="stars"></div>
-        <div class="content">
-            <h1><span class="constellation">Stavan Pathare</span></h1>
-            <p class="roles">
-                <span>Fronted Wizard</span> .
-                <span>Backend Tamer</span> .
-                <span>Full Stack Explorer</span> .
-            </p>
-            <p class="tagline">Crafting web experiences that are out of the world.</p>
-            <button id="journeyBtn" class="journey-btn">🚀 Begin Journey</button>
-        </div>
-    </div>
+<canvas id="space" aria-hidden="true"></canvas>
 
-    <!-- Journey Modal -->
-    <div class="modal" id="modal">
-        <div class="modal-content">
-            <span class="close journey-close">&times;</span>
-            <h2>🌌 Welcome Aboard!</h2>
-            <p>You're about to explore my universe of projects, skills, and adventures. Scrool down or Select a destination</p>
-        </div>
-    </div>
+<header class="nav" id="nav">
+  <a href="#top" class="brand">Stavan<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <!-- About Section -->
-     <section class="about-section" id="about">
-        <h2>🧑‍🚀 About Me</h2>
-        <p>
-            I’m a web developer passionate about crafting immersive digital experiences. 
-      My journey through the universe of code has equipped me with skills in frontend, backend, 
-      and everything in between.
-        </p>
-        <p>
-         I thrive on creating projects that not only look stellar but also perform flawlessly across galaxies.
-        </p>
-     </section>
-
-     <!-- Project Modal -->
-      <div class="project-grid">
-          <div class="project" data-name="Weather App">Weather App</div>
-          <div class="project" data-name="College Finder">College Finder</div>
-          <div class="project" data-name="To-Do list">To-Do list</div>
-          <div class="project" data-name="Expense Tracker">Expense Tracker</div>
-          <div class="project" data-name="Food IQ">Food IQ</div>
-          <div class="project" data-name="UniSummarizer">UniSummarizer</div>
-     </div>
-
-      <div class="modal" id="projectModal">
-        <div class="modal-content">
-             <span class="close project-close">&times;</span>
-             <h2 id="projectTitle">Project Title</h2>
-             <img id="projectImg" src="" alt="Project Screenshot" class="project-img">
-             <p id="projectDesc">Project Discription will appear here....</p>
-             <div id="projectTech" class="tech-stack"></div>
-             <a id="projectLink" href="#" target="_blank" class="explore-btn">View Project</a>
-             <a id="projectRepo" href="#" target="_blank" class="explore-btn">View GitHub Repo</a>
-        </div>
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="roles"><span>Frontend Wizard</span><span>Backend Tamer</span><span>Full Stack Explorer</span></p>
+      <h1>Stavan Pathare</h1>
+      <p class="tagline">Crafting web experiences that are out of this world.</p>
+      <div class="cta">
+        <button id="journeyBtn" class="btn">🚀 Begin Journey</button>
+        <a href="#projects" class="btn ghost">See my work</a>
       </div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <div class="system" id="system">
+        <div class="ring r1"><b class="moon"></b></div>
+        <div class="ring r2"><b class="moon sm"></b></div>
+        <div class="planet"><div class="clouds"></div></div>
+        <div class="saturn"></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+  </section>
 
-      <!-- Skills Section -->
-       <section id="skills" class="skills-section">
-        <h2>🪐 My Tech Universe</h2>
+  <!-- About -->
+  <section id="about" class="reveal">
+    <h2>👨‍🚀 About Me</h2>
+    <div class="glass tilt about-card">
+      <p>I’m a web developer passionate about crafting immersive digital experiences. My journey through the universe of code has equipped me with skills in frontend, backend, and everything in between.</p>
+      <p>I thrive on creating projects that not only look stellar but also perform flawlessly across galaxies.</p>
+    </div>
+  </section>
 
-        <div class="skills-constellation">
-            <svg class="skills-svg" width="100%" height="300">
-                <line x1="20%" y1="50" x2="40%" y2="150" />
-                <line x1="40%" y1="150" x2="60%" y2="80" />
-                <line x1="60%" y1="80" x2="80%" y2="200" />
-                <line x1="20%" y1="50" x2="60%" y2="80" />
-            </svg>
+  <!-- Projects -->
+  <section id="projects" class="reveal">
+    <h2>🪐 Projects</h2>
+    <div class="grid" id="projectGrid"></div>
+  </section>
 
-            <div class="skills-list">
-                <h3>🌟 Frontend</h3>
-                <span class="skill" style="top: 40px; left: 20%;">HTML</span>
-                <span class="skill" style="top: 140px; left: 40%;">CSS</span>
-                <span class="skill" style="top: 70px; left: 60%;">JavaScript</span>
-            </div>
-        </div>
-        <div class="skills-constellation">
-            <svg class="skills-svg" width="100%" height="300">
-                <line x1="20%" y1="50" x2="40%" y2="150" />
-                <line x1="40%" y1="150" x2="60%" y2="80" />
-                <line x1="60%" y1="80" x2="80%" y2="200" />
-                <line x1="20%" y1="50" x2="60%" y2="80" />
-            </svg>
+  <!-- Skills -->
+  <section id="skills" class="reveal">
+    <h2>🌌 My Tech Universe</h2>
+    <div class="grid skills-grid">
+      <div class="glass tilt orbit-card" style="--n:3">
+        <h3>🌟 Frontend</h3>
+        <div class="orbit"><div class="core"></div><div class="spin">
+          <span class="chip" style="--i:0">HTML</span><span class="chip" style="--i:1">CSS</span><span class="chip" style="--i:2">JavaScript</span>
+        </div></div>
+      </div>
+      <div class="glass tilt orbit-card" style="--n:3">
+        <h3>🚀 Backend</h3>
+        <div class="orbit"><div class="core alt"></div><div class="spin">
+          <span class="chip" style="--i:0">Node.js</span><span class="chip" style="--i:1">Express.js</span><span class="chip" style="--i:2">MongoDB Atlas</span>
+        </div></div>
+      </div>
+      <div class="glass tilt orbit-card" style="--n:3">
+        <h3>🛠️ Tools</h3>
+        <div class="orbit"><div class="core warm"></div><div class="spin">
+          <span class="chip" style="--i:0">GitHub</span><span class="chip" style="--i:1">VS Code</span><span class="chip" style="--i:2">Netlify</span>
+        </div></div>
+      </div>
+    </div>
+  </section>
 
-            <div class="skills-list">
-                <h3>🚀  Backend</h3>
-                <span class="skill" style="top: 40px; left: 20%;">Node.js</span>
-                <span class="skill" style="top: 140px; left: 40%;">Express.js</span>
-                <span class="skill" style="top: 70px; left: 60%;">MongoDB Atlas</span>
-            </div>
-        </div>
-        <div class="skills-constellation">
-            <svg class="skills-svg" width="100%" height="300">
-                <line x1="20%" y1="50" x2="40%" y2="150" />
-                <line x1="40%" y1="150" x2="60%" y2="80" />
-                <line x1="60%" y1="80" x2="80%" y2="200" />
-                <line x1="20%" y1="50" x2="60%" y2="80" />
-            </svg>
+  <!-- Certificates -->
+  <section id="certificates" class="reveal">
+    <h2>📜 My Certificates</h2>
+    <div class="grid cert-grid" id="certGrid"></div>
+  </section>
 
-            <div class="skills-list">
-                <h3>🛠️ Tools</h3>
-                <span class="skill" style="top: 40px; left: 20%;">GitHub</span>
-                <span class="skill" style="top: 140px; left: 40%;">VS Code</span>
-                <span class="skill" style="top: 70px; left: 60%;">Netlify</span>
-            </div>
-        </div>
-       </section>
-       <!-- Certificates Section -->
-        <section id="certificates" class="certificates-section">
-            <h2>📜 My Certificates</h2>
-            <div class="certificate" data-name="HTML">HTML</div>
-            <div class="certificate" data-name="C++">C++</div>
-            <div class="certificate" data-name="Github">GitHub</div>
-            <div class="certificate" data-name="CSS">CSS</div>
-            <div class="certificate" data-name="Ecommerce">E-commerce</div>
-            <div class="certificate" data-name="District1">Inter College Third Prize </div>
-            <div class="certificate" data-name="District2">Inter College Second Prize 1</div>
-            <div class="certificate" data-name="District3">Inter College Second Prize 2</div>
-        </section>
-        <!-- Certificate Modal -->
-         <div class="modal" id="certModal">
-            <div class="modal-content">
-                <span class="close cert-close">&times;</span>
-                <h2 id="certTitle">Certificate Title</h2>
-                <img id="certImg" src="" alt="Certificate Image" class="project-img">
-                <a id="certDownload" href="#" download class="explore-btn">Download</a>
-            </div>
-         </div>
-         <!-- Contact Me -->
-          <section id="contact" class="contact-section">
-            <h2>📬 Contact Me</h2>
-            <div class="contact-icons">
-                <a href="https://wa.me/+919970909975" target="_blank">
-                    <img src="assets/icons/whatsapp.png" alt="WhatsApp" class="contact-icon">
-                </a>
-                <a href="http://t.me/Stavan188" target="_blank">
-                    <img src="assets/icons/telegram.png" alt="Telegram" class="contact-icon">
-                </a>
-                <a href="https://www.instagram.com/stavan_pathare?igsh=YjYwOHZ1MHVrdDk1" target="_blank">
-                    <img src="assets/icons/instagram.png" alt="Instagram" class="contact-icon">
-                </a>
-                <a href="https://github.com/stavanpathare" target="_blank">
-                    <img src="assets/icons/Github.png" alt="GitHub" class="contact-icon">
-                </a>
-                <a href="https://www.linkedin.com/in/stavanpathare/" target="_blank">
-                    <img src="assets/icons/linkedin.png" alt="Linkedin" class="contact-icon">
-                </a>
-            </div>
-          </section>
+  <!-- Contact -->
+  <section id="contact" class="reveal">
+    <h2>📬 Contact Me</h2>
+    <div class="contact-icons">
+      <a href="https://wa.me/+919970909975" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="assets/icons/whatsapp.png" alt="WhatsApp" class="contact-icon"></a>
+      <a href="http://t.me/Stavan188" target="_blank" rel="noopener" aria-label="Telegram"><img src="assets/icons/telegram.png" alt="Telegram" class="contact-icon"></a>
+      <a href="https://www.instagram.com/stavan_pathare?igsh=YjYwOHZ1MHVrdDk1" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/icons/instagram.png" alt="Instagram" class="contact-icon"></a>
+      <a href="https://github.com/stavanpathare" target="_blank" rel="noopener" aria-label="GitHub"><img src="assets/icons/Github.png" alt="GitHub" class="contact-icon"></a>
+      <a href="https://www.linkedin.com/in/stavanpathare/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="assets/icons/linkedin.png" alt="LinkedIn" class="contact-icon"></a>
+      <a href="https://stavanlabs.is-a.dev" target="_blank" rel="noopener" aria-label="Stavan Labs"><img src="assets/icons/stavanlabs.png" alt="Stavan Labs" class="contact-icon"></a>
+    </div>
+  </section>
+</main>
 
-    <script src="script.js"></script>
+<footer>© <span id="year"></span> Stavan Pathare · Built among the stars</footer>
+
+<!-- Modals -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="jTitle">
+  <div class="modal-content">
+    <button class="close" aria-label="Close">&times;</button>
+    <h2 id="jTitle">🌌 Welcome Aboard!</h2>
+    <p>You’re about to explore my universe of projects, skills, and adventures. Scroll down or pick a destination.</p>
+    <div class="dest">
+      <a href="#projects" class="btn">Projects</a><a href="#skills" class="btn ghost">Skills</a><a href="#contact" class="btn ghost">Contact</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectTitle">
+  <div class="modal-content">
+    <button class="close" aria-label="Close">&times;</button>
+    <h2 id="projectTitle">Project Title</h2>
+    <img id="projectImg" src="" alt="Project screenshot" class="project-img">
+    <p id="projectDesc">Project description will appear here.</p>
+    <div id="projectTech" class="tech-stack"></div>
+    <div class="dest">
+      <a id="projectLink" href="#" target="_blank" rel="noopener" class="btn">View Project</a>
+      <a id="projectRepo" href="#" target="_blank" rel="noopener" class="btn ghost">View GitHub Repo</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certTitle">
+  <div class="modal-content">
+    <button class="close" aria-label="Close">&times;</button>
+    <h2 id="certTitle">Certificate Title</h2>
+    <img id="certImg" src="" alt="Certificate image" class="project-img">
+    <div class="dest"><a id="certDownload" href="#" download class="btn">Download</a></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
